@@ -134,7 +134,6 @@ readonly graphics=(
 readonly internet=(
   chromium
   filezilla
-  hexchat
   signal-desktop
   transmission-gtk
 )
